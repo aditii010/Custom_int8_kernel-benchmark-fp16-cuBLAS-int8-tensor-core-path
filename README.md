@@ -107,3 +107,8 @@ accelerator.
 v1-v4 implemented and benchmarked across two runs on Kaggle T4 hardware.
 v5 (shape-adaptive dispatch between v3 and v4 by batch size) is planned,
 not yet implemented.
+
+
+---
+
+More of my GPU and LLM systems work: [github.com/aditii010](https://github.com/aditii010)
