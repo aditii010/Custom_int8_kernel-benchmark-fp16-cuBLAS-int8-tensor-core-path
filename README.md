@@ -1,5 +1,13 @@
-# Custom_int8_kernel-benchmark-fp16-cuBLAS-int8-tensor-core-path
-# INT8 GEMM Kernel Optimization for LLM Inference
+<div align="center">
+
+# INT8 GEMM from scratch for LLM inference
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-int8-dark.svg">
+  <img alt="Hand-written INT8 tensor-core GEMM, 1.49x faster than FP16 cuBLAS at batch 8 on a Llama-3-8B layer" src="assets/card-int8-light.svg" width="560">
+</picture>
+
+</div>
 
 A from-scratch INT8 GEMM implementation for the `down_proj` layer of
 Llama-3-8B, built as a sequence of measured kernel versions rather than a
@@ -9,6 +17,7 @@ FP16 cuBLAS baseline.
 
 ## Optimization ladder
 
+```
 FP16 cuBLAS baseline
         |
 v1  naive scalar INT8        (single-element loads, no INT8 hardware paths)
@@ -20,6 +29,7 @@ v3  tensor-core INT8         (nvcuda::wmma, 16x16x16 tiles)
 v4  multi-warp K-split       (8 warps per output tile, shared-mem reduction)
         |
 v5  shape-adaptive dispatch  (not yet implemented)
+```
 
 ## Results
 
