@@ -4,7 +4,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-int8-dark.svg">
-  <img alt="Hand-written INT8 tensor-core GEMM, 1.49x faster than FP16 cuBLAS at batch 8 on a Llama-3-8B layer" src="assets/card-int8-light.svg" width="560">
+  <img alt="Hand-written INT8 tensor-core GEMM, 1.49x faster than FP16 cuBLAS at batch 8 on a Llama-3-8B layer" src="assets/card-int8-light.svg" width="100%">
 </picture>
 
 </div>
