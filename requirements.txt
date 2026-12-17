@@ -1,0 +1,5 @@
+# benchmark.py compiles kernels/*.cu with torch.utils.cpp_extension,
+# so it also needs a CUDA toolkit (nvcc) that matches your PyTorch build.
+torch
+huggingface_hub
+requests

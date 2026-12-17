@@ -1,6 +1,6 @@
 <div align="center">
 
-# INT8 GEMM from scratch for LLM inference
+# Beating FP16 cuBLAS with hand-written INT8 kernels
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/card-int8-dark.svg">
